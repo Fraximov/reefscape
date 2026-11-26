@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "ReefScape 3D",
+  "short_name": "ReefScape",
+  "description": "Plan a reef aquarium in 3D with starter rocks or scans of your own rock.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b23",
+  "theme_color": "#13242b",
+  "icons": [
+    { "src": "icons/reefscape-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/reefscape-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

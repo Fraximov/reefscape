@@ -1,0 +1,222 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A20000000000000000000001 /* ReefScapeScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* ReefScapeScannerApp.swift */; };
+        A20000000000000000000002 /* ScanController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* ScanController.swift */; };
+        A20000000000000000000003 /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* CaptureView.swift */; };
+        A20000000000000000000004 /* ScanFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* ScanFiles.swift */; };
+        A20000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* Assets.xcassets */; };
+        A20000000000000000000006 /* ScanCore in Frameworks */ = {isa = PBXBuildFile; productRef = A80000000000000000000002 /* ScanCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A10000000000000000000001 /* ReefScapeScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReefScapeScannerApp.swift; sourceTree = "<group>"; };
+        A10000000000000000000002 /* ScanController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanController.swift; sourceTree = "<group>"; };
+        A10000000000000000000003 /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+        A10000000000000000000004 /* ScanFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFiles.swift; sourceTree = "<group>"; };
+        A10000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A10000000000000000000006 /* ReefScapeScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReefScapeScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A10000000000000000000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        A30000000000000000000002 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A20000000000000000000006 /* ScanCore in Frameworks */);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A40000000000000000000001 = {
+            isa = PBXGroup;
+            children = (A40000000000000000000002 /* ReefScapeScanner */, A40000000000000000000003 /* Products */);
+            sourceTree = "<group>";
+        };
+        A40000000000000000000002 /* ReefScapeScanner */ = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000001 /* ReefScapeScannerApp.swift */,
+                A10000000000000000000002 /* ScanController.swift */,
+                A10000000000000000000003 /* CaptureView.swift */,
+                A10000000000000000000004 /* ScanFiles.swift */,
+                A10000000000000000000005 /* Info.plist */,
+                A10000000000000000000007 /* Assets.xcassets */,
+            );
+            path = ReefScapeScanner;
+            sourceTree = "<group>";
+        };
+        A40000000000000000000003 /* Products */ = {
+            isa = PBXGroup;
+            children = (A10000000000000000000006 /* ReefScapeScanner.app */);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A50000000000000000000001 /* ReefScapeScanner */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A70000000000000000000002 /* Target build configuration list */;
+            buildPhases = (
+                A30000000000000000000001 /* Sources */,
+                A30000000000000000000002 /* Frameworks */,
+                A30000000000000000000003 /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = ReefScapeScanner;
+            packageProductDependencies = (A80000000000000000000002 /* ScanCore */);
+            productName = ReefScapeScanner;
+            productReference = A10000000000000000000006 /* ReefScapeScanner.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A60000000000000000000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = {
+                    A50000000000000000000001 = {CreatedOnToolsVersion = 16.0; };
+                };
+            };
+            buildConfigurationList = A70000000000000000000001 /* Project build configuration list */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = A40000000000000000000001;
+            packageReferences = (A80000000000000000000001 /* Local ScanCore package */);
+            productRefGroup = A40000000000000000000003 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A50000000000000000000001 /* ReefScapeScanner */);
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        A30000000000000000000003 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A20000000000000000000005 /* Assets.xcassets in Resources */);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A30000000000000000000001 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A20000000000000000000001 /* ReefScapeScannerApp.swift in Sources */,
+                A20000000000000000000002 /* ScanController.swift in Sources */,
+                A20000000000000000000003 /* CaptureView.swift in Sources */,
+                A20000000000000000000004 /* ScanFiles.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A90000000000000000000001 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_TESTABILITY = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        A90000000000000000000002 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+        A90000000000000000000003 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = ReefScapeScanner/Info.plist;
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.reefscape.scanner;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        A90000000000000000000004 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = ReefScapeScanner/Info.plist;
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.reefscape.scanner;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A70000000000000000000001 /* Project build configuration list */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A90000000000000000000001 /* Debug */, A90000000000000000000002 /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A70000000000000000000002 /* Target build configuration list */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A90000000000000000000003 /* Debug */, A90000000000000000000004 /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+        A80000000000000000000001 /* Local ScanCore package */ = {
+            isa = XCLocalSwiftPackageReference;
+            relativePath = ".";
+        };
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        A80000000000000000000002 /* ScanCore */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = A80000000000000000000001 /* Local ScanCore package */;
+            productName = ScanCore;
+        };
+/* End XCSwiftPackageProductDependency section */
+    };
+    rootObject = A60000000000000000000001 /* Project object */;
+}
