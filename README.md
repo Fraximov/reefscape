@@ -53,12 +53,6 @@ The editor saves the layout and scans to IndexedDB in the current browser. Use *
 
 The [GitHub Pages workflow](.github/workflows/deploy-pages.yml) builds the editor to `dist/` and deploys on pushes to `main`. For other static hosts, run `npm run build` and publish `dist/`. Set `VITE_BASE_PATH` to the subdirectory path for builds served under one, such as `/reefscape/`.
 
-The optional Worker in `src/server/cloudWorker.ts` supports signed-in projects and share links. `npm run build:site` packages it for an existing Sites project with an R2 binding. Set `VITE_HOSTED_STUDIO_URL` when building a static editor that should link to a separate cloud-enabled studio.
-
-> [!WARNING]
-> Trust `oai-authenticated-user-id` only behind an authentication gateway that strips any client-supplied value and injects the authenticated user ID. If you self-host directly on Cloudflare Workers, replace the header lookup with real authentication before enabling cloud storage.
-
-Override `VITE_GITHUB_REPO_URL`, `VITE_FEEDBACK_URL` and `VITE_DONATE_URL` at build time to configure community links for a fork. Optional gear URLs live in `src/data/gearRecommendations.ts`.
 
 ## Roadmap
 
