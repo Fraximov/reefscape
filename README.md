@@ -1,24 +1,29 @@
 # ReefScape 3D
 
-ReefScape is a free browser-based aquascape planner for reef aquariums. Start with a demo layout or build to scale with scans of your own rock.
+Plan a reef aquascape in your browser. Move and rotate rocks in a tank built to scale, preview how the layout looks under reef lighting, and plan where each coral will go.
 
-[Open the live studio](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
+[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Watch the 20-second demo](docs/media/reefscape-cube-20-demo.mp4) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
 
-![ReefScape’s demo tank with a rock island and arch](public/social-preview.jpg)
+[![ReefScape’s Waterbox Cube 20 layout with a tall rock island, a swim-through arch, and open sand in between](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4)
 
-## What you can do
+## Try the Cube 20 layout
 
-- Start with an editable demo, pick a tank preset or enter custom dimensions, and place six procedural starter rocks.
-- Import a mesh from Scaniverse, Polycam, KIRI Engine or another scanning app. Trim away the captured table surface and calibrate the remaining rock from one measured dimension.
-- Check glass and overflow clearance, preview LED spectrum and shadows, and use Rapier3D to settle rocks and flag movement.
-- Walk through the build order, place coral pins, and estimate water volume, dry rock and gear for the build.
-- Generate a fitted support for an individual rock, preview the seat, and export a millimeter-scale STL.
-- Export a PNG share card or a portable ReefScape project. The hosted studio also supports signed-in cloud projects and interactive read-only share links.
-- Capture rocks on a supported LiDAR iPhone or iPad with the [iOS companion](ios/README.md) and bring the GLB into the web studio.
+Download the [editable Waterbox Cube 20 project](docs/examples/cube-20.reefscape.json?raw=1), then open it in the studio with **Export → Open project file**. Select a rock and press **G** to move it, **R** to rotate it, or **D** to drop it and let gravity settle it.
+
+## From rock scan to build plan
+
+| Workflow | What you can do |
+| --- | --- |
+| **Set up the tank** | Choose a tank preset or enter custom dimensions. Build with six starter rock shapes or your own scans. |
+| **Use your own rock** | Import a mesh from a scanning app. Trim away the captured surface and calibrate scale from one measurement. The [iOS companion](ios/README.md) captures and exports GLB on supported LiDAR devices. |
+| **Refine the scape** | Check glass and overflow clearance, test which rocks shift, and preview LED spectrum and live shadows. |
+| **Plan the build** | Set a step-by-step rock build order, pin coral locations, and preview growth. Estimate water volume, dry rock, and gear. |
+| **Print a support** | Generate a fitted seat for a rock in its chosen pose and export a millimeter-scale STL. |
+| **Save and share** | Export a PNG share card or a portable project. Sign in on the hosted studio to sync private projects and share interactive read-only 3D links. |
 
 ## Run locally
 
-Use Node.js 22.12 or later and a browser with WebGL enabled.
+Use Node.js 20.19 or later on the 20.x line, or Node.js 22.12 or later. The studio runs in a browser with WebGL enabled.
 
 ```sh
 npm install

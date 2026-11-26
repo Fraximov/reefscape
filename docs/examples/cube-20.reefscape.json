@@ -1,0 +1,233 @@
+{
+  "format": "reefscape",
+  "version": 1,
+  "layout": {
+    "project": {
+      "schemaVersion": 1,
+      "id": "cube-20-channel-reef",
+      "name": "Cube 20 · Channel Reef",
+      "units": "mm",
+      "tank": {
+        "id": "cube-20-tank",
+        "name": "Waterbox Cube 20",
+        "presetId": "waterbox-cube-20",
+        "innerDimensionsMm": {
+          "length": 450,
+          "width": 450,
+          "height": 400
+        },
+        "glassThicknessMm": 6,
+        "waterlineOffsetMm": 25,
+        "sandDepthMm": 23,
+        "clearanceMarginMm": 25,
+        "overflowBox": {
+          "enabled": false,
+          "placement": "back-center",
+          "lengthMm": 150,
+          "depthMm": 85
+        }
+      },
+      "lights": [
+        {
+          "id": "reef-led-1",
+          "name": "Reef LED 1",
+          "position": [
+            -0.12,
+            0.6,
+            0.08
+          ],
+          "intensity": 2.2,
+          "beamAngleDeg": 86,
+          "kelvin": 10700,
+          "enabled": true
+        },
+        {
+          "id": "reef-led-2",
+          "name": "Reef LED 2",
+          "position": [
+            0.13,
+            0.57,
+            -0.09
+          ],
+          "intensity": 1.45,
+          "beamAngleDeg": 96,
+          "kelvin": 16800,
+          "enabled": true
+        }
+      ],
+      "placedRocks": [
+        {
+          "instanceId": "pillar-spire",
+          "assetId": "pillar-spire",
+          "buildStep": 1,
+          "name": "Pillar Spire",
+          "position": [
+            -0.1080288365483284,
+            0.0207174364477396,
+            -0.0876692458987236
+          ],
+          "rotation": [
+            0.16939261098355154,
+            0.15093203050740112,
+            -0.15619533324814108
+          ],
+          "scale": 0.82,
+          "locked": false,
+          "visible": true
+        },
+        {
+          "instanceId": "cave-ledge",
+          "assetId": "cave-ledge",
+          "buildStep": 2,
+          "name": "Cave Ledge",
+          "position": [
+            -0.1138918474316597,
+            0.020797470584511757,
+            0.0551370233297348
+          ],
+          "rotation": [
+            -0.03927207644273594,
+            -0.17792026955682644,
+            -0.023510619289181932
+          ],
+          "scale": 0.56,
+          "locked": false,
+          "visible": true
+        },
+        {
+          "instanceId": "reef-arch",
+          "assetId": "reef-arch",
+          "buildStep": 3,
+          "name": "Reef Arch",
+          "position": [
+            0.10222094506025314,
+            0.02061425894498825,
+            0.02442263625562191
+          ],
+          "rotation": [
+            -0.08789524958098524,
+            0.27846310520727174,
+            0.04169563518509616
+          ],
+          "scale": 0.67,
+          "locked": false,
+          "visible": true
+        },
+        {
+          "instanceId": "branch-tonga",
+          "assetId": "branch-tonga",
+          "buildStep": 4,
+          "name": "Tonga Branch",
+          "position": [
+            0.09900622069835663,
+            0.021992413327097893,
+            -0.11100054532289505
+          ],
+          "rotation": [
+            -0.012062741746842602,
+            0.44961456558174534,
+            0.026342366387883488
+          ],
+          "scale": 0.53,
+          "locked": false,
+          "visible": true
+        },
+        {
+          "instanceId": "base-boulder",
+          "assetId": "base-boulder",
+          "buildStep": 5,
+          "name": "Base Boulder",
+          "position": [
+            0.10899999737739563,
+            0.02186962217092514,
+            0.14499999582767487
+          ],
+          "rotation": [
+            0,
+            -0.3699999982947036,
+            0
+          ],
+          "scale": 0.37,
+          "locked": false,
+          "visible": true
+        }
+      ],
+      "coralPins": [
+        {
+          "id": "coral-1",
+          "rockId": "pillar-spire",
+          "zone": "sps",
+          "position": [
+            0.00031649957893407904,
+            0.17009106131685395,
+            -0.03791538848931716
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "growthRadius": 0.034
+        },
+        {
+          "id": "coral-2",
+          "rockId": "cave-ledge",
+          "zone": "lps",
+          "position": [
+            0.010873251218724815,
+            0.13592143696782544,
+            0.03895164524440902
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "growthRadius": 0.044
+        },
+        {
+          "id": "coral-3",
+          "rockId": "reef-arch",
+          "zone": "lps",
+          "position": [
+            0.000193899102499423,
+            0.18271151879851738,
+            0.0030431705570331535
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "growthRadius": 0.042
+        },
+        {
+          "id": "coral-4",
+          "rockId": "branch-tonga",
+          "zone": "softies",
+          "position": [
+            0.021185155511745376,
+            0.11568108226044824,
+            0.014497469229795511
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "growthRadius": 0.04
+        }
+      ],
+      "updatedAt": "2026-11-26T00:00:00.000Z"
+    },
+    "wet": true,
+    "view": "isometric",
+    "projection": "perspective",
+    "overlays": {
+      "clearance": false,
+      "growth": false,
+      "thirds": false
+    }
+  },
+  "scans": []
+}
