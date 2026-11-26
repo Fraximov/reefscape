@@ -4,16 +4,18 @@ Plan a reef aquascape in your browser. Move and rotate rocks in a tank built to 
 
 [Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Download the 20-second demo (MP4)](docs/media/reefscape-cube-20-demo.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
 
-[![ReefScape’s Waterbox Cube 20 layout with a tall rock island, a swim-through arch, and open sand in between](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4?raw=1)
+[![ReefScape’s Waterbox Cube 20 with a stacked rock tower, a lower coral shelf, and a swim-through arch across an open sand channel](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4?raw=1)
 
 <details>
-<summary>Preview moving and rotating rocks</summary>
+<summary>Preview stacking and rotating rocks</summary>
 
-![Accelerated preview of sliding the spire and arch into position, then rotating the arch](docs/media/cube-20-editing-preview.gif)
+![Accelerated preview of positioning the foundation and shelf, lifting and rotating the spire, and settling it onto the stack](docs/media/cube-20-editing-preview.gif)
 
 </details>
 
 ## Try the Cube 20 layout
+
+The example pairs a spire stacked on a wide foundation with a lower shelf for corals. The arch sits opposite the tower across an open sand channel.
 
 Download the [editable Waterbox Cube 20 project](docs/examples/cube-20.reefscape.json?raw=1), then open it in the studio with **Export → Open project file**. Select a rock and press **G** to move it, **R** to rotate it, or **D** to drop it and let gravity settle it.
 

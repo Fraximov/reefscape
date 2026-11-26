@@ -5,7 +5,7 @@
     "project": {
       "schemaVersion": 1,
       "id": "cube-20-channel-reef",
-      "name": "Cube 20 · Channel Reef",
+      "name": "Cube 20 · Stacked Channel Reef",
       "units": "mm",
       "tank": {
         "id": "cube-20-tank",
@@ -57,76 +57,114 @@
       ],
       "placedRocks": [
         {
-          "instanceId": "pillar-spire",
-          "assetId": "pillar-spire",
-          "buildStep": 1,
-          "name": "Pillar Spire",
+          "instanceId": "stack-base",
+          "assetId": "base-boulder",
+          "name": "Foundation Rock",
+          "scale": 0.76,
           "position": [
-            -0.1080288365483284,
-            0.0207174364477396,
-            -0.0876692458987236
+            -0.10015880316495895,
+            0.02131948620080948,
+            -0.0646771714091301
           ],
           "rotation": [
-            0.16939261098355154,
-            0.15093203050740112,
-            -0.15619533324814108
+            -0.02877463583996187,
+            -0.004524783719689225,
+            -0.12158681996119082
           ],
-          "scale": 0.82,
+          "visible": true,
           "locked": false,
-          "visible": true
+          "buildStep": 1
         },
         {
-          "instanceId": "cave-ledge",
+          "instanceId": "lower-buttress",
           "assetId": "cave-ledge",
-          "buildStep": 2,
-          "name": "Cave Ledge",
+          "name": "Cave Footing",
+          "scale": 0.48,
           "position": [
-            -0.1138918474316597,
-            0.020797470584511757,
-            0.0551370233297348
+            -0.11751033365726471,
+            0.020872294902801514,
+            0.07780187577009201
           ],
           "rotation": [
-            -0.03927207644273594,
-            -0.17792026955682644,
-            -0.023510619289181932
+            -0.2910634101232946,
+            1.4346596887177114,
+            0.27017170698554105
           ],
-          "scale": 0.56,
+          "visible": true,
           "locked": false,
-          "visible": true
+          "buildStep": 2
+        },
+        {
+          "instanceId": "flat-shelf",
+          "assetId": "flat-shelf",
+          "name": "Coral Shelf",
+          "scale": 0.51,
+          "position": [
+            -0.12072888761758804,
+            0.08755839616060257,
+            0.04863942041993141
+          ],
+          "rotation": [
+            0.10393487478523646,
+            -0.8538685022404527,
+            0.10547802507458832
+          ],
+          "visible": true,
+          "locked": false,
+          "buildStep": 3
+        },
+        {
+          "instanceId": "pillar-spire",
+          "assetId": "pillar-spire",
+          "name": "Pillar Spire",
+          "scale": 0.65,
+          "position": [
+            -0.0819990411400795,
+            0.13323546946048737,
+            -0.06851161271333694
+          ],
+          "rotation": [
+            -0.14649660749123194,
+            0.11861197961534448,
+            0.10446912870069779
+          ],
+          "visible": true,
+          "locked": false,
+          "buildStep": 4
         },
         {
           "instanceId": "reef-arch",
           "assetId": "reef-arch",
-          "buildStep": 3,
+          "buildStep": 5,
           "name": "Reef Arch",
           "position": [
-            0.10222094506025314,
-            0.02061425894498825,
-            0.02442263625562191
+            0.09822065383195877,
+            0.02060956507921219,
+            0.026431964710354805
           ],
           "rotation": [
-            -0.08789524958098524,
-            0.27846310520727174,
-            0.04169563518509616
+            -0.08486270973677122,
+            0.27856609546083305,
+            0.04034977143319489
           ],
-          "scale": 0.67,
+          "scale": 0.645,
           "locked": false,
           "visible": true
         },
         {
           "instanceId": "branch-tonga",
           "assetId": "branch-tonga",
-          "buildStep": 4,
+          "buildStep": 6,
           "name": "Tonga Branch",
           "position": [
-            0.09900622069835663,
-            0.021992413327097893,
-            -0.11100054532289505
+            0.09899309277534485,
+            0.021989403292536736,
+            -0.11100897192955017
           ],
           "rotation": [
-            -0.012062741746842602,
-            0.44961456558174534,
-            0.026342366387883488
+            -0.01178771303318606,
+            0.4490140682752668,
+            0.02601887826404546
           ],
           "scale": 0.53,
           "locked": false,
@@ -135,11 +173,11 @@
         {
           "instanceId": "base-boulder",
           "assetId": "base-boulder",
-          "buildStep": 5,
+          "buildStep": 7,
           "name": "Base Boulder",
           "position": [
             0.10899999737739563,
-            0.02186962217092514,
+            0.02186964638531208,
             0.14499999582767487
           ],
           "rotation": [
@@ -158,41 +196,41 @@
           "rockId": "pillar-spire",
           "zone": "sps",
           "position": [
-            0.00031649957893407904,
-            0.17009106131685395,
-            -0.03791538848931716
+            0.018956857725904677,
+            0.2772118084090956,
+            0.007609706293801505
           ],
           "normal": [
             0,
             1,
             0
           ],
-          "growthRadius": 0.034
+          "growthRadius": 0.036
         },
         {
           "id": "coral-2",
-          "rockId": "cave-ledge",
+          "rockId": "flat-shelf",
           "zone": "lps",
           "position": [
-            0.010873251218724815,
-            0.13592143696782544,
-            0.03895164524440902
+            0.0022364807274660864,
+            0.07987044692407153,
+            -0.009358036905368294
           ],
           "normal": [
             0,
             1,
             0
           ],
-          "growthRadius": 0.044
+          "growthRadius": 0.043
         },
         {
           "id": "coral-3",
           "rockId": "reef-arch",
           "zone": "lps",
           "position": [
-            0.000193899102499423,
-            0.18271151879851738,
-            0.0030431705570331535
+            0.0027271954864470367,
+            0.18717434917798206,
+            0.012379878470273633
           ],
           "normal": [
             0,
@@ -206,9 +244,9 @@
           "rockId": "branch-tonga",
           "zone": "softies",
           "position": [
-            0.021185155511745376,
-            0.11568108226044824,
-            0.014497469229795511
+            -0.000861651845582234,
+            0.0693411930434198,
+            -0.008249441553128413
           ],
           "normal": [
             0,
