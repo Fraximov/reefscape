@@ -2,22 +2,27 @@
 
 Plan a reef aquascape in your browser. Move and rotate rocks in a tank built to scale, preview how the layout looks under reef lighting, and plan where each coral will go.
 
-[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Download the 20-second demo (MP4)](docs/media/reefscape-cube-20-demo.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
+[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Download the 20-second Switchback video (MP4)](docs/media/reefscape-switchback-20s.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
 
-[![ReefScape’s Waterbox Cube 20 with a stacked rock tower, a lower coral shelf, and a swim-through arch across an open sand channel](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4?raw=1)
+[![The Switchback layout in a Waterbox Cube 20, with a tall spire and a reef arch spanning two piers](docs/media/switchback-cover.jpg)](docs/media/reefscape-switchback-20s.mp4?raw=1)
 
 <details>
-<summary>Preview stacking and rotating rocks</summary>
+<summary>Preview the build, arch tip, and correction</summary>
 
-![Accelerated preview of positioning the foundation and shelf, lifting and rotating the spire, and settling it onto the stack](docs/media/cube-20-editing-preview.gif)
+![The eight-rock assembly comes together, the arch tips in the stability test, and moving it 22 mm back seats it on both piers](docs/media/switchback-preview.gif)
 
 </details>
 
-## Try the Cube 20 layout
+## Try Switchback in ReefScape
 
-The example pairs a spire stacked on a wide foundation with a lower shelf for corals. The arch sits opposite the tower across an open sand channel.
+Switchback fits eight rocks and three elevated pieces in a Waterbox Cube 20. In the challenge, the arch starts 22 mm forward of its stable position.
 
-Download the [editable Waterbox Cube 20 project](docs/examples/cube-20.reefscape.json?raw=1), then open it in the studio with **Export → Open project file**. Select a rock and press **G** to move it, **R** to rotate it, or **D** to drop it and let gravity settle it.
+- [Editable Switchback layout](docs/examples/switchback.reefscape.json) — The finished assembly shown at the end of the video.
+- [Switchback stability challenge](docs/examples/switchback-stability-challenge.reefscape.json) — The starting position that makes the arch tip.
+
+1. Use GitHub’s **Download raw file** button on either project page, then open the file in ReefScape with **Export → Open project file**.
+2. In the challenge, click **Test stability** below the viewport. Expand **1 rock may need support** to see the arch’s peak shift and rotation. Choose **Preview settled poses** to see where it lands.
+3. Choose **Show edited poses**, then select **Reef Arch** in the rock list. In **Move**, set **Z position** to `-48.354` mm and press **Enter**. Run **Test stability** again to see **No significant movement**.
 
 ## From rock scan to build plan
 

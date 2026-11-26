@@ -1,0 +1,225 @@
+{
+  "format": "reefscape",
+  "version": 1,
+  "layout": {
+    "project": {
+      "schemaVersion": 1,
+      "id": "stacked-09-switchback",
+      "name": "Switchback",
+      "units": "mm",
+      "tank": {
+        "id": "cube-20-gallery",
+        "name": "Waterbox Cube 20",
+        "presetId": "waterbox-cube-20",
+        "innerDimensionsMm": {
+          "length": 450,
+          "width": 450,
+          "height": 400
+        },
+        "glassThicknessMm": 6,
+        "waterlineOffsetMm": 25,
+        "sandDepthMm": 23,
+        "clearanceMarginMm": 25,
+        "overflowBox": {
+          "enabled": false,
+          "placement": "back-center",
+          "lengthMm": 150,
+          "depthMm": 85
+        }
+      },
+      "placedRocks": [
+        {
+          "instanceId": "t-stack-base",
+          "assetId": "base-boulder",
+          "name": "Foundation Rock",
+          "scale": 0.6771600000000001,
+          "position": [
+            -0.082981,
+            0.021215,
+            0.040342
+          ],
+          "rotation": [
+            -0.027648,
+            -0.905939,
+            -0.13634
+          ],
+          "visible": true,
+          "locked": false,
+          "buildStep": 1
+        },
+        {
+          "instanceId": "t-pillar-spire",
+          "assetId": "pillar-spire",
+          "name": "Pillar Spire",
+          "scale": 0.57915,
+          "position": [
+            -0.071732,
+            0.120591,
+            0.050867
+          ],
+          "rotation": [
+            -0.16881,
+            -0.777669,
+            -0.030469
+          ],
+          "visible": true,
+          "locked": false,
+          "buildStep": 2
+        },
+        {
+          "assetId": "base-boulder",
+          "instanceId": "g-pier-a",
+          "name": "Left Pier",
+          "scale": 0.34056000000000003,
+          "position": [
+            0.022894,
+            0.021351,
+            -0.008701
+          ],
+          "rotation": [
+            3.103334,
+            1.097805,
+            3.061144
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 3
+        },
+        {
+          "assetId": "base-boulder",
+          "instanceId": "g-pier-b",
+          "name": "Right Pier",
+          "scale": 0.34056000000000003,
+          "position": [
+            0.117828,
+            0.021468,
+            -0.090348
+          ],
+          "rotation": [
+            0.019027,
+            -0.453844,
+            -0.118562
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 4
+        },
+        {
+          "assetId": "reef-arch",
+          "instanceId": "g-span",
+          "name": "Reef Arch",
+          "scale": 0.5874659999999999,
+          "position": [
+            0.070401,
+            0.069481,
+            -0.048354
+          ],
+          "rotation": [
+            -0.261006,
+            0.777522,
+            0.156953
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 5
+        },
+        {
+          "assetId": "cave-ledge",
+          "instanceId": "s-lower-buttress",
+          "name": "Coral Shelf Footing",
+          "scale": 0.404613,
+          "position": [
+            -0.091787,
+            0.021048,
+            -0.113602
+          ],
+          "rotation": [
+            -3.103325,
+            0.068403,
+            3.118
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 6
+        },
+        {
+          "assetId": "flat-shelf",
+          "instanceId": "s-flat-shelf",
+          "name": "Coral Shelf",
+          "scale": 0.307989,
+          "position": [
+            -0.096821,
+            0.078294,
+            -0.122221
+          ],
+          "rotation": [
+            -0.065318,
+            -0.360701,
+            0.191711
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 7
+        },
+        {
+          "assetId": "base-boulder",
+          "instanceId": "r-",
+          "name": "Base Boulder",
+          "scale": 0.28709999999999997,
+          "position": [
+            0.084048,
+            0.02187,
+            0.12573
+          ],
+          "rotation": [
+            0,
+            0.35,
+            0
+          ],
+          "locked": false,
+          "visible": true,
+          "buildStep": 8
+        }
+      ],
+      "coralPins": [],
+      "updatedAt": "2026-11-26T00:00:00.000Z",
+      "lights": [
+        {
+          "id": "reef-led-1",
+          "name": "Reef LED 1",
+          "position": [
+            -0.11,
+            0.61,
+            0.09
+          ],
+          "intensity": 1.9,
+          "beamAngleDeg": 85,
+          "kelvin": 10700,
+          "enabled": true
+        },
+        {
+          "id": "reef-led-2",
+          "name": "Reef LED 2",
+          "position": [
+            0.12,
+            0.6,
+            -0.1
+          ],
+          "intensity": 1.18,
+          "beamAngleDeg": 85,
+          "kelvin": 15400,
+          "enabled": true
+        }
+      ]
+    },
+    "view": "isometric",
+    "wet": false,
+    "projection": "perspective",
+    "overlays": {
+      "clearance": false,
+      "growth": false,
+      "thirds": false
+    }
+  },
+  "scans": []
+}
