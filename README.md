@@ -2,9 +2,16 @@
 
 Plan a reef aquascape in your browser. Move and rotate rocks in a tank built to scale, preview how the layout looks under reef lighting, and plan where each coral will go.
 
-[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Watch the 20-second demo](docs/media/reefscape-cube-20-demo.mp4) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
+[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Download the 20-second demo (MP4)](docs/media/reefscape-cube-20-demo.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
 
-[![ReefScape’s Waterbox Cube 20 layout with a tall rock island, a swim-through arch, and open sand in between](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4)
+[![ReefScape’s Waterbox Cube 20 layout with a tall rock island, a swim-through arch, and open sand in between](docs/media/waterbox-cube-20.jpg)](docs/media/reefscape-cube-20-demo.mp4?raw=1)
+
+<details>
+<summary>Preview moving and rotating rocks</summary>
+
+![Accelerated preview of sliding the spire and arch into position, then rotating the arch](docs/media/cube-20-editing-preview.gif)
+
+</details>
 
 ## Try the Cube 20 layout
 
