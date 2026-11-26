@@ -4,7 +4,7 @@ import { projectRepository, rockLibraryRepository } from './indexedDbRepository'
 import type { StudioLayout } from './repository';
 
 const prefix = '/api/reefscape';
-export const hostedStudio = 'https://reefscape-studio.good-pig-9925.chatgpt.site';
+export const hostedStudio = import.meta.env.VITE_HOSTED_STUDIO_URL ?? '';
 
 export interface CloudProject { id: string; name: string; updated: string }
 
@@ -18,8 +18,10 @@ async function request(path: string, init?: RequestInit) {
 }
 
 export async function cloudSession() {
-  const response = await request('/session');
-  if (!response.headers.get('Content-Type')?.includes('application/json')) return { hosted: false, signedIn: false };
+  const response = await fetch('/api/reefscape/session', { credentials: 'same-origin', cache: 'no-store' });
+  if (!response.ok || !response.headers.get('Content-Type')?.includes('application/json')) {
+    return { hosted: false, signedIn: false };
+  }
   const value = await response.json() as { signedIn: boolean };
   return { hosted: true, signedIn: value.signedIn };
 }

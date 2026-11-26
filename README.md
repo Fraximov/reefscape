@@ -2,7 +2,7 @@
 
 Plan a reef aquascape in your browser. Move and rotate rocks in a tank built to scale, preview how the layout looks under reef lighting, and plan where each coral will go.
 
-[Open ReefScape](https://reefscape-studio.good-pig-9925.chatgpt.site/) · [Download the 20-second Switchback video (MP4)](docs/media/reefscape-switchback-20s.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
+[Open ReefScape](https://fraximov.github.io/reefscape/) · [Download the 20-second Switchback video (MP4)](docs/media/reefscape-switchback-20s.mp4?raw=1) · [Feedback and roadmap](https://github.com/Fraximov/reefscape/issues) · [MIT license](LICENSE)
 
 [![The Switchback layout in a Waterbox Cube 20, with a tall spire and a reef arch spanning two piers](docs/media/switchback-cover.jpg)](docs/media/reefscape-switchback-20s.mp4?raw=1)
 
@@ -33,7 +33,7 @@ Switchback fits eight rocks and three elevated pieces in a Waterbox Cube 20. In 
 | **Refine the scape** | Check glass and overflow clearance, test which rocks shift, and preview LED spectrum and live shadows. |
 | **Plan the build** | Set a step-by-step rock build order, pin coral locations, and preview growth. Estimate water volume, dry rock, and gear. |
 | **Print a support** | Generate a fitted seat for a rock in its chosen pose and export a millimeter-scale STL. |
-| **Save and share** | Export a PNG share card or a portable project. Sign in on the hosted studio to sync private projects and share interactive read-only 3D links. |
+| **Save and share** | Export a PNG share card or a portable project. Authenticated Worker deployments also support private cloud sync and interactive read-only 3D links. |
 
 ## Run locally
 
@@ -47,13 +47,16 @@ npm run preview
 npm test
 ```
 
-The editor saves the layout and scans to IndexedDB on the current device. Use the project export to carry them to another browser. Cloud sync requires the hosted studio.
+The editor saves the layout and scans to IndexedDB in the current browser. Use **Export → ReefScape project** to carry them to another browser or site.
 
 ## Static hosting
 
-The local editor builds to `dist/`. Use `npm run build` and output directory `dist` for [Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/build-configuration/). For a subdirectory build, set `VITE_BASE_PATH` to the path, such as `/reefscape/`. GitHub Pages can use the [manual deployment workflow](.github/workflows/deploy-pages.yml) once Pages is configured to use GitHub Actions.
+The [GitHub Pages workflow](.github/workflows/deploy-pages.yml) builds the editor to `dist/` and deploys on pushes to `main`. For other static hosts, run `npm run build` and publish `dist/`. Set `VITE_BASE_PATH` to the subdirectory path for builds served under one, such as `/reefscape/`.
 
-The production studio uses the Worker in `src/server/cloudWorker.ts` for signed-in projects and share links. `npm run build:site` packages that version for an existing Sites project with an R2 binding. The static build provides the local editor and links to the hosted studio for cloud features.
+The optional Worker in `src/server/cloudWorker.ts` supports signed-in projects and share links. `npm run build:site` packages it for an existing Sites project with an R2 binding. Set `VITE_HOSTED_STUDIO_URL` when building a static editor that should link to a separate cloud-enabled studio.
+
+> [!WARNING]
+> Trust `oai-authenticated-user-id` only behind an authentication gateway that strips any client-supplied value and injects the authenticated user ID. If you self-host directly on Cloudflare Workers, replace the header lookup with real authentication before enabling cloud storage.
 
 Override `VITE_GITHUB_REPO_URL`, `VITE_FEEDBACK_URL` and `VITE_DONATE_URL` at build time to configure community links for a fork. Optional gear URLs live in `src/data/gearRecommendations.ts`.
 

@@ -71,7 +71,9 @@ async function returnObject(bucket: Bucket, key: string) {
 
 async function handleCloud(request: Request, bucket: Bucket, url: URL) {
   const path = url.pathname.slice(api.length);
-  // Sites dispatch supplies the authenticated identity on requests to the deployed worker.
+  // SECURITY: Trust this header only behind an authentication gateway that strips
+  // client-supplied values and injects the authenticated user ID. Replace this
+  // lookup with real authentication when self-hosting directly on Cloudflare Workers.
   const owner = request.headers.get('oai-authenticated-user-id');
   const { method } = request;
   if (method === 'GET' && path === '/session') return json({ signedIn: Boolean(owner) });

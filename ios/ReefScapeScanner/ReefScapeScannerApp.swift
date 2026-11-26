@@ -19,7 +19,7 @@ struct ScannerView: View {
     @State private var deleteConfirmation = false
     @Environment(\.openURL) private var openURL
 
-    private let studioURL = URL(string: "https://reefscape-studio.good-pig-9925.chatgpt.site")!
+    private let studioURL = URL(string: "https://fraximov.github.io/reefscape/")!
     private let background = Color(red: 0.04, green: 0.09, blue: 0.13)
     private let panel = Color(red: 0.07, green: 0.16, blue: 0.21)
 

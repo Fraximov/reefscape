@@ -44,16 +44,23 @@ export function CloudDialog({ close }: { close: () => void }) {
       if (!busy) close();
     }}>
       <header className="calibration-header">
-        <div><h2 id="cloud-heading">Cloud & sharing</h2><p>Sync a private project or share a read-only snapshot.</p></div>
+        <div>
+          <h2 id="cloud-heading">Cloud & sharing</h2>
+          {session?.hosted && <p>Sync a private project or share a read-only snapshot.</p>}
+        </div>
         <button type="button" aria-label="Close cloud panel" disabled={busy} onClick={close}><X size={19} /></button>
       </header>
       <div className="cloud-panel">
         {!session && !problem && <p role="status">Checking cloud connection…</p>}
         {session && !session.hosted && (
-          <div>
-            <p>Cloud sync runs in the hosted studio. Export a project file here and open it there to move an existing layout.</p>
-            <a className="cloud-link" href={hostedStudio} target="_blank" rel="noreferrer">Open hosted studio</a>
-          </div>
+          hostedStudio ? (
+            <div>
+              <p>Cloud sync runs in the hosted studio. Export a project file here and open it there to move an existing layout.</p>
+              <a className="cloud-link" href={hostedStudio} target="_blank" rel="noreferrer">Open hosted studio</a>
+            </div>
+          ) : (
+            <p>Layouts and scans are stored in this browser. Use <strong>Export → ReefScape project</strong> to download a copy you can share or open on another device.</p>
+          )
         )}
         {session?.hosted && !session.signedIn && (
           <div>

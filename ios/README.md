@@ -11,7 +11,7 @@ The companion guides you through a full circle around a rock, with optional pass
 ## Move a scan to ReefScape
 
 1. In the scan result, tap **Share GLB**. Choose **Save to Files** to import on the same phone, or **AirDrop** to send the file to a Mac.
-2. Open ReefScape Studio and select **Rock library → Import**. Choose the GLB, enter one measured dimension in the calibration dialog, and save it to your library. [ReefScape Studio](https://reefscape-studio.good-pig-9925.chatgpt.site)
+2. Open ReefScape Studio and select **Rock library → Import**. Choose the GLB, enter one measured dimension in the calibration dialog, and save it to your library. [ReefScape Studio](https://fraximov.github.io/reefscape/)
 
 ## Verify the converter
 

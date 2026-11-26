@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, loadEnv } from 'vite';
 
 export default defineConfig(({ mode }) => ({
-  base: loadEnv(mode, '.').VITE_BASE_PATH || '/',
+  base: (loadEnv(mode, '.').VITE_BASE_PATH ?? '').replace(/\/+$/, '') + '/',
   plugins: [
     react(),
     tailwindcss(),
