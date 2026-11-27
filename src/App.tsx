@@ -98,6 +98,7 @@ export default function App() {
             <span className="save-status" role="status" data-error={saveStatus.endsWith('-error') || undefined}>
               <HardDrive size={15} aria-hidden="true" /> {statusText}
             </span>
+            <a className="guide-link" href={`${import.meta.env.BASE_URL}guide.html`}>Guide</a>
             <HistoryControls />
           </div>
         </div>

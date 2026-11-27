@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#13242b" />
+    <title>3D Reef Tank Aquascaping Guide | ReefScape 3D</title>
+    <meta name="description" content="Learn to plan a reef rockscape in 3D, scan your own rock, check glass clearance and stack stability, and print a custom rock base with ReefScape 3D." />
+    <link rel="canonical" href="https://fraximov.github.io/reefscape/guide.html" />
+    <link rel="icon" href="./reefscape.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ReefScape 3D" />
+    <meta property="og:title" content="3D Reef Tank Aquascaping Guide | ReefScape 3D" />
+    <meta property="og:description" content="Plan a reef rockscape to scale, import your own rock scans, test stability, and export a fitted STL rock base." />
+    <meta property="og:url" content="https://fraximov.github.io/reefscape/guide.html" />
+    <meta property="og:image" content="https://fraximov.github.io/reefscape/social-preview.jpg" />
+    <meta property="og:image:alt" content="ReefScape showing a stacked Waterbox Cube 20 aquascape." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ReefScape 3D free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ReefScape 3D is free and open source under the MIT license. You can use the browser studio without an account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I scan my own live rock?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. If you can safely take the piece out of the aquarium, make a 3D mesh of it, import the mesh, trim the capture surface, and calibrate it from a real measurement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ReefScape 3D work on Mac, Windows, and iPad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The studio runs in a current browser with WebGL enabled on Mac, Windows, and iPad. The optional iOS scanning companion requires a supported iPhone or iPad with LiDAR."
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #10191e;
+        color: #e6f0ed;
+        --accent: #94e4ce;
+        --muted: #a6b8bc;
+        --border: #2a3a40;
+        --panel: #162229;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; font-size: 1rem; line-height: 1.65; }
+      a { color: var(--accent); text-underline-offset: .17em; }
+      a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      img { display: block; max-width: 100%; }
+      code { font-size: .92em; }
+      h1, h2, p, figure { margin: 0; }
+      h1, h2 { line-height: 1.12; text-wrap: balance; }
+      p, li, dd { color: var(--muted); }
+      strong { color: #e6f0ed; }
+
+      .shell { width: min(100%, 1100px); margin-inline: auto; padding-inline: clamp(18px, 5vw, 42px); }
+      .site-header { background: #141f25; border-bottom: 1px solid var(--border); }
+      .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 12px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; color: #e6f0ed; font-weight: 670; text-decoration: none; }
+      .site-header nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+      .site-header nav a { padding-block: 7px; color: var(--muted); font-size: .875rem; }
+      .site-header nav a:hover { color: var(--accent); }
+
+      .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 50px); padding-block: clamp(34px, 7vw, 72px); }
+      .hero h1 { font-size: clamp(2.35rem, 5.8vw, 4.3rem); font-weight: 680; letter-spacing: -.055em; }
+      .hero p { margin-top: 16px; max-width: 42ch; font-size: 1.05rem; }
+      .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 10px 17px; border-radius: 8px; background: var(--accent); color: #122b26; font-weight: 680; text-decoration: none; }
+      .cta:hover { background: #b4f1df; }
+      .hero .cta { margin-top: 24px; }
+      .hero-visual { aspect-ratio: 1.27; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--panel); }
+      .hero-visual img { width: 172%; max-width: none; height: auto; transform: translate(-32.4%, -8.3%); }
+
+      .guide-content { max-width: 740px; margin-inline: auto; }
+      .guide-content section { padding-block: 30px; border-top: 1px solid var(--border); }
+      .guide-content h2 { margin-bottom: 13px; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 660; letter-spacing: -.03em; }
+      .guide-content ol, .guide-content ul { margin: 12px 0 0; padding-inline-start: 23px; }
+      .guide-content li + li { margin-top: 8px; }
+      .guide-content li::marker { color: var(--accent); }
+      .guide-content .presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 22px; }
+      .guide-content .presets li { margin: 0; }
+      .faq { margin: 0; }
+      .faq dt { font-weight: 660; }
+      .faq dd { margin: 4px 0 16px; }
+      .faq dd:last-child { margin-bottom: 0; }
+      .bottom-cta { border-top: 1px solid var(--border); padding-block: 28px 48px; }
+
+      @media (max-width: 700px) {
+        .hero { grid-template-columns: minmax(0, 1fr); }
+        .hero-visual { max-width: 500px; }
+      }
+      @media (max-width: 440px) {
+        .guide-content .presets { grid-template-columns: minmax(0, 1fr); }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./"><img src="./reefscape.svg" width="32" height="32" alt="" /> ReefScape 3D</a>
+        <nav aria-label="Guide sections">
+          <a href="#scan">Scan rock</a>
+          <a href="#presets">Tank presets</a>
+          <a href="#checks">Reef checks</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="hero" aria-labelledby="guide-title">
+        <div>
+          <h1 id="guide-title">Plan your reef aquascape in 3D</h1>
+          <p>Build a rockscape to scale, try your own rock scans, and check how the assembly fits before you glue or cement the real pieces.</p>
+          <a class="cta" href="./">Open ReefScape 3D Studio</a>
+        </div>
+        <figure class="hero-visual">
+          <img src="./social-preview.jpg" width="1280" height="720" alt="A stacked rock tower, coral shelf, and swim-through arch in a Waterbox Cube 20." />
+        </figure>
+      </section>
+
+      <div class="guide-content">
+        <section id="planning">
+          <h2>Plan a rockscape before you glue</h2>
+          <p>Pick a tank preset or enter the inside dimensions of your aquarium. Move and rotate starter rocks or your own scans to compare islands, shelves, and arches. Leave open sand and room for fish to swim. Step through the build order so you can see which pieces need to go in first.</p>
+        </section>
+
+        <section id="scan">
+          <h2>Scan your own dry or live rock for free</h2>
+          <ol>
+            <li><strong>Capture a mesh.</strong> Set the rock on a stable surface in even light and scan around it at several heights. Use <a href="https://scaniverse.com/">Scaniverse</a> or the <a href="https://github.com/Fraximov/reefscape/tree/main/ios#readme">ReefScape iOS LiDAR companion</a> on a supported device. You can also capture a mesh with Polycam.</li>
+            <li><strong>Export and import.</strong> Export a <code>.glb</code> mesh and choose <strong>Import scan</strong> in ReefScape’s Rock library. If your <a href="https://learn.poly.cam/hc/en-us/articles/27756102599572-What-File-Types-Can-Polycam-Export">Polycam export</a> is glTF, import the <code>.gltf</code> and any accompanying files together.</li>
+            <li><strong>Trim and calibrate.</strong> In <strong>Calibrate scan</strong>, use <strong>Trim bottom</strong> to remove the captured table or floor. Measure one axis of the real rock and enter that length to set the scale before saving it to the library.</li>
+          </ol>
+        </section>
+
+        <section id="presets">
+          <h2>Supported reef tank presets</h2>
+          <p>Choose one of these starting points, or enter custom inside dimensions to match your aquarium.</p>
+          <ul class="presets">
+            <li>Waterbox Cube 20</li>
+            <li>Fluval Evo 13.5</li>
+            <li>Innovative Marine Nuvo 40</li>
+            <li>Red Sea Reefer 250</li>
+            <li>Red Sea Reefer 350</li>
+            <li>Standard 40 Breeder</li>
+            <li>Standard 75 Gallon</li>
+          </ul>
+        </section>
+
+        <section id="checks">
+          <h2>Check clearance, stability, and coral placement</h2>
+          <ul>
+            <li><strong>Magnetic algae-scraper clearance.</strong> Set a clearance margin based on the scraper’s in-tank thickness and the room it needs to move. Turn on <strong>Clearance</strong> to flag rocks near the glass or overflow.</li>
+            <li><strong>Gravity settling and stability.</strong> Use <strong>Drop to settle</strong> on a rock, then run <strong>Test stability</strong> below the viewport. The Rapier3D simulation flags pieces that shift or rotate so you can revisit their supports.</li>
+            <li><strong>Reef lighting and coral growth.</strong> Adjust LED color temperature from 10,000 K to 20,000 K and preview live shadows. Place coral growth pins for SPS, LPS, or soft corals and check the space you’ve left for them.</li>
+            <li><strong>3D-printable rock bases.</strong> Select a rock and open <strong>Print support</strong> to generate a fitted seat for its current pose. Preview how it fits, then export the base as a millimeter-scale STL.</li>
+          </ul>
+        </section>
+
+        <section id="faq">
+          <h2>Frequently asked questions</h2>
+          <dl class="faq">
+            <dt>Is ReefScape 3D free?</dt>
+            <dd>Yes. ReefScape 3D is free and open source under the MIT license. You can use the browser studio without an account.</dd>
+            <dt>Can I scan my own live rock?</dt>
+            <dd>Yes. If you can safely take the piece out of the aquarium, make a 3D mesh of it, import the mesh, trim the capture surface, and calibrate it from a real measurement.</dd>
+            <dt>Does ReefScape 3D work on Mac, Windows, and iPad?</dt>
+            <dd>Yes. The studio runs in a current browser with WebGL enabled on Mac, Windows, and iPad. The optional iOS scanning companion requires a supported iPhone or iPad with LiDAR.</dd>
+          </dl>
+        </section>
+
+        <div class="bottom-cta"><a class="cta" href="./">Open ReefScape 3D Studio</a></div>
+      </div>
+    </main>
+  </body>
+</html>

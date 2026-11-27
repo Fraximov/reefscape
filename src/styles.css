@@ -75,6 +75,11 @@ button:disabled { cursor: default; }
 .save-status { gap: 6px; color: var(--muted); font-size: .8125rem; }
 .save-status svg { color: var(--accent); flex-shrink: 0; }
 .save-status[data-error] { color: #ffc0b2; }
+.guide-link { color: var(--accent); text-decoration: underline; text-underline-offset: .18em; }
+.header-actions .guide-link { display: inline-flex; align-items: center; min-height: 38px; font-size: .875rem; }
+.guide-link:hover { color: #c3f5e6; }
+noscript .studio { max-width: 760px; }
+noscript .studio p + p { margin-top: 12px; }
 
 .history-controls button {
   display: flex;
@@ -863,6 +868,7 @@ button:disabled { cursor: default; }
 }
 
 @media (max-width: 450px) {
+  .header-inner { flex-wrap: wrap; gap: 2px 12px; padding-block: 8px; }
   .viewport-bottom { flex-wrap: wrap; gap: 6px; }
   .projection-control { min-height: 33px; }
   .camera-control button { padding-inline: 8px; }
